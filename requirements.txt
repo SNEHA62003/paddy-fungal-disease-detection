@@ -1,0 +1,9 @@
+streamlit>=1.32
+opencv-python
+scikit-learn
+xgboost
+tensorflow
+matplotlib
+pillow
+numpy
+joblib
